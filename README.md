@@ -18,7 +18,7 @@ DevOps / Platform инженер, немного знаю Backend (Java). Стр
 - **Автоматизация**: Shell, Python-скрипты, self‑service инструменты для разработчиков.
 - **Мониторинг и логирование**: Prometheus, Grafana, ELK‑стек, алертинг и дашборды.
 - **Разработка как инструмент**: Java/Python/TypeScript для внутренних сервисов, утилит и интеграций.
-- **Развиваю свои проекты**: [DevOps база знаний](https://devops.evgeniymsk.ru), [DevOps-Campus.ru](https://devops-campus.ru)
+- **Развиваю свои проекты**: [Learn.DevOps-Campus.ru](https://learn.devops-campus.ru)
 ### Стек
 **DevOps / Platform**
 
